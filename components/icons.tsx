@@ -67,6 +67,17 @@ export function LensIcon(props: IconProps) {
   );
 }
 
+export function PortfolioIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" {...props}>
+      <rect x="5" y="12" width="3" height="7" rx="1.5" fill="currentColor" />
+      <rect x="10.5" y="8" width="3" height="11" rx="1.5" fill="currentColor" />
+      <rect x="16" y="5" width="3" height="14" rx="1.5" fill="currentColor" />
+      <path d="M4.5 19.5H19.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export function ChevronRightIcon(props: IconProps) {
   return (
     <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" {...props}>

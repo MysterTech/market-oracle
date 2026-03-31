@@ -52,4 +52,21 @@ test.describe("Market Oracle visual capture", () => {
       fullPage: true,
     });
   });
+
+  test("portfolio page", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 1220 });
+    await page.goto("/portfolio");
+
+    await expect(
+      page.getByRole("heading", {
+        name: /Positioning, concentration, and which India signals can move the book\./i,
+      })
+    ).toBeVisible();
+    await expect(page.getByText(/Holding Ledger/i)).toBeVisible();
+
+    await page.screenshot({
+      path: "test-results/oracle-portfolio-page.png",
+      fullPage: true,
+    });
+  });
 });

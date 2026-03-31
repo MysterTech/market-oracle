@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { CausalGraph, MiniHistoryChart, PulseChart, SparkTrack } from "@/components/data-viz";
 import {
@@ -12,6 +13,7 @@ import {
   FeedIcon,
   LensIcon,
   OracleMark,
+  PortfolioIcon,
 } from "@/components/icons";
 import {
   holdingMap,
@@ -396,6 +398,14 @@ function UtilityRail({
         >
           <LensIcon />
         </button>
+        <Link
+          aria-label="Portfolio page"
+          className="icon-button"
+          href="/portfolio"
+          title="Portfolio page"
+        >
+          <PortfolioIcon />
+        </Link>
       </div>
       <div className="utility-rail__footer">
         <span>IST</span>
